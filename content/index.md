@@ -1,5 +1,6 @@
 ---
-title: Template for Knowledge Base Docs Websites
+title: Just Horsing Around Knowledge
+Introduction: Welcome to Just Horsing Around Knowledge where you can learn about different horse breeds and what they're known for
 ---
 ## The index page
 
